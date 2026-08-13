@@ -1,4 +1,4 @@
-# ⚡ DevLSM — Interactive Storage Engine, WAL & SSTable Compaction Studio (React)
+#  DevLSM — Interactive Storage Engine, WAL & SSTable Compaction Studio (React)
 
 DevLSM is an interactive database storage engine and Log-Structured Merge-Tree (LSM-Tree) simulator built with React. It models the core write/read paths powering high-throughput databases (RocksDB, LevelDB, Apache Cassandra): Write-Ahead Logging (WAL), volatile sorted MemTables, automatic Level 0 SSTable flushing, tombstone deletions, and major merge-sort level compactions.
 
