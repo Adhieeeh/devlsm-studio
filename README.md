@@ -12,5 +12,5 @@ DevLSM is an interactive database storage engine and Log-Structured Merge-Tree (
 *  **Multi-Tier Point Lookups:** Visualizes point read execution paths (`MemTable` ➔ `L0 SSTables` ➔ `L1 SSTables`).
 
 ##  Running Instructions
-1. Install dependencies: `npm install`
+
 
