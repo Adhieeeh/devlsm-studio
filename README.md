@@ -1,16 +1,13 @@
-# React + Vite
+# ⚡ DevLSM — Interactive Storage Engine, WAL & SSTable Compaction Studio (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+DevLSM is an interactive database storage engine and Log-Structured Merge-Tree (LSM-Tree) simulator built with React. It models the core write/read paths powering high-throughput databases (RocksDB, LevelDB, Apache Cassandra): Write-Ahead Logging (WAL), volatile sorted MemTables, automatic Level 0 SSTable flushing, tombstone deletions, and major merge-sort level compactions.
 
-Currently, two official plugins are available:
+## ⚡ Technical Architecture Overview
+* 📝 **Write-Ahead Logging (WAL):** Appends sequential transaction logs to disk prior to RAM mutation for crash durability.
+* 💾 **In-Memory MemTable & Disk Flushing:** Maintains an in-RAM sorted key-value buffer, automatically flushing immutable Level 0 SSTable disk files upon reaching capacity thresholds.
+* 🧹 **Major Level Compaction:** Merge-sorts Level 0 SSTable files into consolidated Level 1 files, purging tombstone markers and deduplicating key updates.
+* 🔍 **Multi-Tier Point Lookups:** Visualizes point read execution paths (`MemTable` ➔ `L0 SSTables` ➔ `L1 SSTables`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Running Instructions
+1. Install dependencies: `npm install`
+2. Launch dev server: `npm run dev`
