@@ -13,4 +13,4 @@ DevLSM is an interactive database storage engine and Log-Structured Merge-Tree (
 
 ##  Running Instructions
 1. Install dependencies: `npm install`
-2. Launch dev server: `npm run dev`
+
